@@ -1,6 +1,6 @@
-[![FOCH 范海龙 · 打开交互作品集](https://ffoch5720-commits.github.io/assets/cover.jpg)](https://ffoch5720-commits.github.io/)
+[![foch · 打开交互作品集](https://ffoch5720-commits.github.io/assets/cover.jpg)](https://ffoch5720-commits.github.io/)
 
-# FOCH · 范海龙
+# foch
 
 我在销售管理和一线培训中做了八年。现在我关注两个问题，AI 在客户追问时能否守住合规边界，员工在试点结束后是否还愿意用它。
 
